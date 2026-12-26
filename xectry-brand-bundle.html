@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XECTRY — Brand Kit Bundle (Logo, Icons, Stylesheet &amp; Frame)</title>
+  <style id="xectry-stylesheet">
+    :root {
+      --xectry-bg: #0f172a;
+      --xectry-surface: #1e293b;
+      --xectry-surface-2: #334155;
+      --xectry-text: #f8fafc;
+      --xectry-muted: #94a3b8;
+      --xectry-accent: #38bdf8;
+      --xectry-accent-green: #22c55e;
+      --xectry-border: #475569;
+      --xectry-radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--xectry-bg);
+      color: var(--xectry-text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+
+    .xectry-shell {
+      max-width: 880px;
+      margin: 0 auto;
+      display: grid;
+      gap: 16px;
+    }
+
+    .xectry-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--xectry-surface);
+      border: 1px solid var(--xectry-border);
+      border-radius: var(--xectry-radius);
+      padding: 18px;
+    }
+
+    .xectry-logo {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 auto;
+    }
+
+    .xectry-title {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.04em;
+    }
+
+    .xectry-subtitle {
+      margin: 4px 0 0;
+      color: var(--xectry-muted);
+      font-size: 0.92rem;
+    }
+
+    .xectry-icons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .xectry-icon-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--xectry-surface);
+      border: 1px solid var(--xectry-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .xectry-icon-card img {
+      width: 28px;
+      height: 28px;
+      flex: 0 0 auto;
+    }
+
+    .xectry-frame-wrap {
+      background: var(--xectry-surface);
+      border: 1px solid var(--xectry-border);
+      border-radius: var(--xectry-radius);
+      padding: 14px;
+    }
+
+    .xectry-frame-label {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      color: var(--xectry-accent-green);
+      font-weight: 600;
+    }
+
+    iframe.xectry-iframe {
+      width: 100%;
+      min-height: 260px;
+      border: 1px solid var(--xectry-surface-2);
+      border-radius: 12px;
+      background: var(--xectry-bg);
+    }
+
+    .xectry-footer {
+      background: var(--xectry-surface);
+      border: 1px solid var(--xectry-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 0.88rem;
+      color: var(--xectry-muted);
+    }
+
+    .xectry-footer strong {
+      color: var(--xectry-text);
+    }
+  </style>
+</head>
+<body>
+  <div class="xectry-shell">
+    <header class="xectry-header">
+      <div class="xectry-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="XECTRY logo">
+  <defs>
+    <linearGradient id="xectryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="#0f172a" stroke="url(#xectryGrad)" stroke-width="8" />
+  <path d="M72 72 L184 184 M184 72 L72 184" stroke="url(#xectryGrad)" stroke-width="22" stroke-linecap="round" />
+  <circle cx="128" cy="128" r="22" fill="#f8fafc" />
+</svg></div>
+      <div>
+        <h1 class="xectry-title">XECTRY</h1>
+        <p class="xectry-subtitle">Sponsored by Rear Admiral JE Ake (Rtd) &bull; Inspired by DIGITAL PSYCHOLOGY 2027</p>
+      </div>
+    </header>
+
+    <section class="xectry-icons" aria-label="XECTRY Icons">
+      <div class="xectry-icon-card">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2338bdf8'%3E%3Cpath d='M12 2L4 5v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V5l-8-3z'/%3E%3C/svg%3E" alt="5-Step Biometric Gate icon" />
+        <div>
+          <strong>5-Step Gate</strong><br />
+          <span class="xectry-subtitle">BIOMETRIC_STRONG + AES-GCM</span>
+        </div>
+      </div>
+      <div class="xectry-icon-card">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2334d399'%3E%3Cpath d='M12 14a3 3 0 003-3V5a3 3 0 00-6 0v6a3 3 0 003 3zm5-3a5 5 0 01-10 0H5a7 7 0 006 6.92V21h2v-3.08A7 7 0 0019 11h-2z'/%3E%3C/svg%3E" alt="Call Announcer icon" />
+        <div>
+          <strong>Call Announcer</strong><br />
+          <span class="xectry-subtitle">9s &bull; 4-Language Offline TTS</span>
+        </div>
+      </div>
+      <div class="xectry-icon-card">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fbbf24'%3E%3Cpath d='M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z'/%3E%3C/svg%3E" alt="12-Behaviour Priority icon" />
+        <div>
+          <strong>12-Behaviour Rank</strong><br />
+          <span class="xectry-subtitle">Room Persistence &amp; Audit</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="xectry-frame-wrap">
+      <p class="xectry-frame-label">Embedded Preview Frame (&lt;iframe&gt;)</p>
+      <iframe
+        class="xectry-iframe"
+        title="XECTRY Embedded Module Frame"
+        sandbox=""
+        srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;body style=&quot;margin:0;padding:18px;background:#0f172a;color:#f8fafc;font-family:system-ui,sans-serif;&quot;&gt;&lt;h3 style=&quot;margin:0 0 8px;color:#38bdf8;&quot;&gt;XECTRY Offline Module Frame&lt;/h3&gt;&lt;p style=&quot;margin:0 0 8px;color:#cbd5e1;&quot;&gt;API 24&amp;ndash;36 &bull; Jetpack Compose &bull; Room + KSP &bull; Keystore Sealing&lt;/p&gt;&lt;p style=&quot;margin:0;color:#22c55e;font-size:0.9rem;&quot;&gt;Sponsored by Rear Admiral JE Ake (Rtd) &bull; Inspired by DIGITAL PSYCHOLOGY 2027&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;">
+      </iframe>
+    </section>
+
+    <footer class="xectry-footer">
+      <strong>XECTRY</strong> &mdash; Sponsored by Rear Admiral JE Ake (Rtd) &mdash; Inspired by DIGITAL PSYCHOLOGY 2027
+    </footer>
+  </div>
+</body>
+</html>
