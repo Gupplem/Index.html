@@ -2,7 +2,7 @@
 
 - **App Name:** XECTRY
 - **Sponsor:** Rear Admiral JE Ake (Rtd)
-- **Inspiration:** DIGITAL PSYCHOLOGY 2027
+- **Inspired by:** DIGITAL PSYCHOLOGY 2027
 
 ## Architecture Notes
 - Offline-first Android application (API 24–36, target 36) using Jetpack Compose and Room persistence (`OfflineAppDatabase`).
